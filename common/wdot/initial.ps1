@@ -10,7 +10,7 @@ Invoke-WebRequest -Uri $zipUrl -OutFile $zipPath -UseBasicParsing
 
 # Extract
 Expand-Archive -Path $zipPath -DestinationPath $temp -Force
-$scriptRoot = Get-ChildItem -Path $temp -Directory | Where-Object { $_.Name -like "wdot-*" } | Select-Object -First 1 -ExpandProperty FullName
+$scriptRoot = Get-ChildItem -Path $temp -Directory -Depth 3 | Where-Object { $_.Name -eq "wdot" } | Select-Object -First 1 -ExpandProperty FullName
 
 # Run the main script with desired parameters
 & "$scriptRoot\Windows_Optimization.ps1" -ConfigProfile "prod-vd" -Optimizations All -AcceptEULA -Verbose
