@@ -8,7 +8,7 @@
 $ErrorActionPreference = 'Stop'
 $Destination = "C:\ProgramData\SDL\scripts\image-apps"
 $TempPath = "C:\Temp\SoftwareInstall"
-$RepoZipUrl = "https://github.com/isg187/azurecustom/archive/refs/heads/main.zip"
+$RepoZipUrl = "https://github.com/isg187/image-apps/archive/refs/heads/main.zip"
 $InstallDir = Join-Path $Destination "install"
 $LogDir = Join-Path $Destination "logs"
 $ConfigPath = "C:\temp\aib-install-config.json"
