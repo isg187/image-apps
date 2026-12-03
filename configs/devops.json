@@ -1,0 +1,8 @@
+{
+    "installDirs": [
+        "devops"
+    ],
+    "commonScripts": [
+        "finalizer.ps1"
+    ]
+}

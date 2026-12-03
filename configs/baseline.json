@@ -1,0 +1,8 @@
+{
+    "installDirs": [
+        "baseline"
+    ],
+    "commonScripts": [
+        "wdot/initial.ps1"
+    ]
+}
