@@ -48,7 +48,10 @@ function Write-Log {
         catch { }
     }
 }
-
+# Before extracting, clear the destination
+if (Test-Path $Destination) {
+    Remove-Item $Destination -Recurse -Force
+}
 try {
     if (Test-Path $TempPath) {
         Remove-Item -Path $TempPath -Recurse -Force -ErrorAction SilentlyContinue
