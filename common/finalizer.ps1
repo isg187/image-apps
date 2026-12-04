@@ -12,7 +12,8 @@
 
 [CmdletBinding()]
 param(
-    [string]$LogPath
+    [string]$LogPath,
+    [switch]$Force
 )
 
 $ErrorActionPreference = 'Stop'
